@@ -1,0 +1,24 @@
+﻿<Page x:Class="Kino.Pages.AddAf"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:Kino.Pages"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="AddAf">
+
+    <Grid Background="White" >
+        <Label x:Name="lName" Content="Кинотеатр" FontWeight="Bold" Margin="10,18,681,404"></Label>
+        <Label x:Name="lZal" Content="Фильм: " Margin="10,61,716,358"></Label>
+        <Label x:Name="lTime" Content="Время Фильма: " Margin="10,92,681,320"></Label>
+        <Label x:Name="lPrice" Content="Цена: " Margin="10,174,716,237"></Label>
+        <Button Content="Добавить" Name="Add"  Click="ADD" HorizontalAlignment="Left" Margin="685,405,0,0" VerticalAlignment="Top" Width="75"/>
+        <TextBox x:Name="price" Height="25" Margin="119,174,40,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="time_film" Height="26" Margin="119,98,40,0" VerticalAlignment="Top"/>
+        <TextBox x:Name="film" Height="26" Margin="119,61,40,0" VerticalAlignment="Top"/>
+        <ComboBox x:Name="kinoteatrs" Height="25" Margin="119,21,10,0" VerticalAlignment="Top"/>
+        <Label x:Name="lPrice_Копировать" Content="Дата:" Margin="10,135,716,276"/>
+        <DatePicker x:Name="data" Height="30" Margin="119,140,40,0" VerticalAlignment="Top"/>
+    </Grid>
+</Page>

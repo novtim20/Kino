@@ -1,0 +1,14 @@
+﻿<Window x:Class="Kino.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Kino"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800" MinHeight="450" MinWidth="800">
+    <Grid>
+        <Button Click="OpenKino" Content="Кинотеатры" Height="25" Margin="10,10,0,0" HorizontalAlignment="Left" Width="100" VerticalAlignment="Top"/>
+        <Button Click="OpenAfisha" Content="Афишы" Height="25" Margin="0,10,10,0" HorizontalAlignment="Right" Width="100" VerticalAlignment="Top"/>
+        <Frame x:Name="Frame" NavigationUIVisibility="Hidden" Margin="0,40,0,0"/>
+    </Grid>
+</Window>

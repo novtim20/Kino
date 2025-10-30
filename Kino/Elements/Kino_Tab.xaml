@@ -1,0 +1,15 @@
+﻿<UserControl x:Class="Kino.Elements.Kino_Tab"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:Kino.Elements"
+             mc:Ignorable="d" d:DesignHeight="150" d:DesignWidth="500">
+    <Grid Background="White" >
+        <Label x:Name="lName" Content="Кинотеатр" FontWeight="Bold" Margin="19,10,318,105"></Label>
+        <Label x:Name="lZal" Content="Количестов Залов: " Margin="19,48,318,20"></Label>
+        <Label x:Name="lMest" Content="Количество Мест: " Margin="19,81,199,34"></Label>
+        <Button Content="Изменить" Click="EditDocument" HorizontalAlignment="Left" Margin="315,121,0,0" VerticalAlignment="Top" Width="75"/>
+        <Button Content="Удалить" Click="DeleteDocument" HorizontalAlignment="Left" Margin="395,120,0,0" VerticalAlignment="Top" Width="75"/>
+    </Grid>
+</UserControl>

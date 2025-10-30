@@ -1,0 +1,34 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34728.123
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Kino", "Kino\Kino.csproj", "{4D65FC72-5106-451E-875B-2096C93CB5AC}"
+	ProjectSection(ProjectDependencies) = postProject
+		{9C2147D2-EF90-45AC-8A71-EB0BF573B635} = {9C2147D2-EF90-45AC-8A71-EB0BF573B635}
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WorkingBD", "WorkingBD\WorkingBD.csproj", "{9C2147D2-EF90-45AC-8A71-EB0BF573B635}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{4D65FC72-5106-451E-875B-2096C93CB5AC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{4D65FC72-5106-451E-875B-2096C93CB5AC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{4D65FC72-5106-451E-875B-2096C93CB5AC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{4D65FC72-5106-451E-875B-2096C93CB5AC}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9C2147D2-EF90-45AC-8A71-EB0BF573B635}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9C2147D2-EF90-45AC-8A71-EB0BF573B635}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9C2147D2-EF90-45AC-8A71-EB0BF573B635}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9C2147D2-EF90-45AC-8A71-EB0BF573B635}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {6105F2CF-19A6-4096-8105-2F7447DD53D3}
+	EndGlobalSection
+EndGlobal
